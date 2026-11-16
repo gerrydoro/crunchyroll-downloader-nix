@@ -104,6 +104,30 @@ If Crunchyroll rate-limits an episode anyway, it's retried in place (starting at
 - Open a Terminal/Command prompt, and go to the folder where you cloned the repo
 - Run `go build .`
 
+### Nix (Recommended)
+
+This project includes a [Nix flake](flake.nix) for reproducible builds and development environments.
+
+**Run directly (no installation needed):**
+```shell
+nix run github:gerardo/crunchyroll-downloader-nix -- --help
+```
+
+**Build the binary:**
+```shell
+nix build github:gerardo/crunchyroll-downloader-nix
+./result/bin/crunchyroll-downloader --help
+```
+
+**Enter development shell:**
+```shell
+nix develop github:gerardo/crunchyroll-downloader-nix
+# Or from a local clone:
+nix develop
+```
+
+The dev shell includes: Go 1.26, FFmpeg, golangci-lint, staticcheck, and delve (dlv).
+
 ## Help
 
 ### How do I get my `etp_rt` cookie?
