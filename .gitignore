@@ -12,3 +12,26 @@ private_key.pem
 /crunchyroll-downloader
 *.exe
 result
+result-*
+
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+build/
+*.log
+
+# Editor
+.vscode/
+*.swp
+*~
+
+# OS
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Direnv
+.direnv/
+.envrc.local
